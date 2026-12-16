@@ -1,0 +1,5 @@
+text,prediction
+Are we meeting at the library tomorrow?,ham
+Congratulations! You have won a free cash prize! Call now!,spam
+Please call me when you get home.,ham
+URGENT! Claim your free reward today!,spam
