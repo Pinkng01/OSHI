@@ -1,0 +1,4 @@
+dataset,rows,columns,missing_cells,duplicate_rows
+pokemon,800,12,387,0
+combats,50000,3,0,1952
+tests,10000,2,0,70

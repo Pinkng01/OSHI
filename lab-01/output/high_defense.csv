@@ -1,0 +1,4 @@
+#,Name,Type 1,Type 2,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary
+225,Mega Steelix,Steel,Ground,75,125,230,55,95,30,2,False
+231,Shuckle,Bug,Rock,20,10,230,10,230,5,2,False
+334,Mega Aggron,Steel,,70,140,230,60,80,50,3,False

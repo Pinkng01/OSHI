@@ -1,0 +1,16 @@
+pokemon_id,name,attribute,value
+1,Bulbasaur,attack,49.0
+2,Ivysaur,attack,62.0
+3,Venusaur,attack,82.0
+4,Mega Venusaur,attack,100.0
+5,Charmander,attack,52.0
+1,Bulbasaur,defense,49.0
+2,Ivysaur,defense,63.0
+3,Venusaur,defense,83.0
+4,Mega Venusaur,defense,123.0
+5,Charmander,defense,43.0
+1,Bulbasaur,speed,45.0
+2,Ivysaur,speed,60.0
+3,Venusaur,speed,80.0
+4,Mega Venusaur,speed,80.0
+5,Charmander,speed,65.0
