@@ -1,0 +1,23 @@
+Model: qwen3-vl:4b
+
+=== chat ===
+Prompt: Поясни українською у двох реченнях, чим оперативна пам’ять відрізняється від SSD.
+Answer: Оперативна пам’ять (RAM) — це волатильне зберігання даних, що втрачає інформацію при вимкненні живлення, але працює швидко для обробки активних процесів. SSD (Solid State Drive), навпаки, є неперервним зберігачем даних, який залишається без потужності та використовується для довгострокового зберігання файлів.
+Status: OK; seconds: 63.52; tokens/s: 29.38
+
+=== chat_followup ===
+Prompt: А яка з них зберігає дані після вимкнення живлення? Відповідай одним реченням.
+Answer: SSD зберігає дані після вимкнення живлення, а оперативна пам'ять (RAM) — ні.
+Status: OK; seconds: 14.93; tokens/s: 34.86
+
+=== generate ===
+Prompt: Українською мовою напиши рівно три короткі поради щодо безпеки паролів. Одна порада на рядок.
+Answer: Використовуйте довгі паролі (найменше 12 символів).  
+Не використовуйте прості слова або фрази.  
+Додайте символи, цифри та великі літери до паролю.
+Status: OK; seconds: 33.18; tokens/s: 71.38
+
+=== vision ===
+Prompt: Look at the chart. Which category has the highest count and what is its value? Answer in one short sentence.
+Answer: The "Blocked" category has the highest count, with a value of 12.
+Status: OK; seconds: 22.86; tokens/s: 71.83

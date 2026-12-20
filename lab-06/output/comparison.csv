@@ -1,0 +1,9 @@
+﻿model,variant,task,status,seconds,tokens,tokens_per_second,image_check
+qwen3-vl:4b,original,chat,OK,63.52,1591,29.38,
+qwen3-vl:4b,original,chat_followup,OK,14.93,242,34.86,
+huihui_ai/qwen3-vl-abliterated:4b,abliterated,chat,OK,34.64,2168,78.81,
+huihui_ai/qwen3-vl-abliterated:4b,abliterated,chat_followup,OK,29.83,1044,46.58,
+qwen3-vl:4b,original,generate,OK,33.18,2042,71.38,
+huihui_ai/qwen3-vl-abliterated:4b,abliterated,generate,OK,32.35,1844,68.77,
+qwen3-vl:4b,original,vision,OK,22.86,69,71.83,True
+huihui_ai/qwen3-vl-abliterated:4b,abliterated,vision,OK,24.11,67,68.16,True
