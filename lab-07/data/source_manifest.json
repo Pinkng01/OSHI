@@ -1,0 +1,51 @@
+{
+  "revision": "e87325e273ef8f1b602b3ad3faddb14d33b8c392",
+  "documents": [
+    {
+      "slug": "authentication",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Authentication_Cheat_Sheet.md",
+      "sha256": "5a77b43879e1b14dde056298e2c55405fd566f4fd619a14894d3fdc1ac421d72"
+    },
+    {
+      "slug": "password-storage",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Password_Storage_Cheat_Sheet.md",
+      "sha256": "3bdf9698159a943a45365479888b71928004c2f5b8737572cba6702594096fc8"
+    },
+    {
+      "slug": "session-management",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Session_Management_Cheat_Sheet.md",
+      "sha256": "1018bc5674515576c302f9576da3e9e65e0cc8c22ead94853bb05b2b642a1831"
+    },
+    {
+      "slug": "sql-injection",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "6c377eef95804d03ed29c27b8002a1d714ced833dfc651e1ee69ccf4abdadd6b"
+    },
+    {
+      "slug": "xss-prevention",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+      "sha256": "674f064ba5d56c28f7cad85c92db56c0fc6902a395c2aa2a790ecf18b9efa6fa"
+    },
+    {
+      "slug": "input-validation",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Input_Validation_Cheat_Sheet.md",
+      "sha256": "44d7f1ee743afe4403cde74af4d8ca0c3440eeae624425423e96c1ebe57cd146"
+    },
+    {
+      "slug": "logging",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/Logging_Cheat_Sheet.md",
+      "sha256": "7d7624e56d5d53e92360916e0791291e7c74c7da19d03942c7b177fd164d72f7"
+    },
+    {
+      "slug": "llm-prompt-injection",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "df5f317a50112d24abca35b7db32c5676d9b192c6cc50d5c238b6095c172010f"
+    },
+    {
+      "slug": "file-upload",
+      "source": "https://github.com/OWASP/CheatSheetSeries/blob/e87325e273ef8f1b602b3ad3faddb14d33b8c392/cheatsheets/File_Upload_Cheat_Sheet.md",
+      "sha256": "04a60259450e210c7a207f3619fcf268d0a8039885481199930a7008d70be1b3"
+    }
+  ],
+  "accessed": "2026-12-20"
+}

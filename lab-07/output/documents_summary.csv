@@ -1,0 +1,10 @@
+﻿document,H2,links_removed,images_removed,html_removed,sections_removed,site_check,raw_only_headings,site_only_headings
+authentication,7,64,0,0,1,match,,
+password-storage,5,35,0,0,1,match,,
+session-management,12,60,1,0,2,match,,
+sql-injection,5,14,0,0,1,match,,
+xss-prevention,8,23,0,0,2,match,,
+input-validation,4,40,0,0,1,match,,
+logging,5,19,1,0,1,match,,
+llm-prompt-injection,9,55,0,0,1,match,,
+file-upload,4,25,0,0,1,match,,

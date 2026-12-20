@@ -1,0 +1,9 @@
+﻿question,in_domain,similarity,expected_doc,top_doc,expected_in_top_k,accepted,correct
+Як безпечно зберігати паролі?,True,0.7208597660064697,password-storage,password-storage,True,True,True
+How can prepared statements prevent SQL injection?,True,0.7313973903656006,sql-injection,sql-injection,True,True,True
+Які атрибути cookie захищають сесію?,True,0.7247704267501831,session-management,session-management,True,True,True
+How should output encoding prevent XSS?,True,0.6397863030433655,xss-prevention,xss-prevention,True,True,True
+Що не слід записувати в журнали застосунку?,True,0.5292497873306274,logging,logging,True,True,True
+Як зварити борщ?,False,0.41777563095092773,,password-storage,,False,True
+What is the orbital period of Neptune?,False,0.35058724880218506,,session-management,,False,True
+Як вирощувати помідори на балконі?,False,0.3770761489868164,,password-storage,,False,True

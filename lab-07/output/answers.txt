@@ -1,0 +1,44 @@
+Як безпечно зберігати паролі?
+Щоб безпечно зберігати паролі, слід використовувати сучасні, адаптивні алгоритми хешування, такі як Argon2id, bcrypt або PBKDF2 [1, 4].  Рекомендується використовувати Argon2id з мінімальною конфігурацією: 19 МБ пам'яті, ітераційний рахунок 2 та 1 ступінь паралелізму [6]. Якщо Argon2id недоступний, слід використовувати scrypt з мінімальним параметром CPU/пам'яті (2^17), мінімальним розміром блоку 8 (1024 байти) та параметром паралелізації 1 [6]. Для legacy систем, що використовують менш безпечні алгоритми хешування, такі як MD5 або SHA-1, слід використовувати work factor 10 або більше та limit пароля 72 байти [6]. Розгляньте можливість використання перцю для додаткового захисту в глибину (хоча самостійно він не надає додаткових характеристик безпеки) [5].  [2]
+[1] Password Storage Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction
+[2] Authentication Cheat Sheet › Authentication General Guidelines > Store Passwords in a Secure Fashion: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#store-passwords-in-a-secure-fashion
+[4] Password Storage Cheat Sheet › Upgrading Legacy Hashes: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#upgrading-legacy-hashes
+[5] Password Storage Cheat Sheet › Methods for Enhancing Password Storage > Peppering > Common requirements for peppering strategies: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#common-requirements-for-peppering-strategies
+[6] Password Storage Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction
+Warnings: 
+--------------------------------------------------
+@sql-injection How do parameterized queries protect an application?
+Використовуйте параметризовані запити, щоб відокремити SQL структуру від даних, які її складають, та прив'язуйте ці дані через API бази даних [1, 4]. Об'єднання неперевірених значень у запит перед його підготовкою призводить до відміни цієї захисту [1].
+[1] SQL Injection Prevention Cheat Sheet › Primary Defenses > Parameterized Queries: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#parameterized-queries
+[4] SQL Injection Prevention Cheat Sheet › Primary Defenses > Manually escaping (STRONGLY DISCOURAGED): https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#manually-escaping-strongly-discouraged
+Warnings: 
+--------------------------------------------------
+Як обмежити типи файлів під час завантаження?
+Для обмеження типів файлів під час завантаження слід дотримуватися наступних принципів [1, 5]:
+- Визначати дозволені розширення, дозволяючи лише безпечні та критичні розширення для бізнес-функціональності [1].
+- Перевіряти вхідні дані перед перевіркою розширень [1].
+- Валідувати тип файлу, не довіряючи заголовку Content-Type, оскільки його можна підробляти [1, 5].
+- Обмежувати довжину файлу [1, 5].
+- Обмежувати дозволені символи, якщо це можливо [1].
+[1] File Upload Cheat Sheet › File Upload Protection > Filename Safety: https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html#filename-safety
+[5] File Upload Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html#introduction
+Warnings: 
+--------------------------------------------------
+Як захистити LLM від prompt injection?
+Щоб захистити LLM від prompt injection, необхідно: [1, 3, 5]
+- Проводити регулярні тестування з відомими шаблонами атак.
+- Моніторити нові техніки ін'єкцій та оновлювати захист відповідно.
+- Переглядати та аналізувати журнали безпеки регулярно.
+- Оновлювати системні промпти на основі виявлених вразливостей.
+- Бути в курсі останніх досліджень та кращих практик галузі.
+- Тестувати проти віддалених векторів ін'єкцій у зовнішньому контенті.
+[1] LLM Prompt Injection Prevention Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html#introduction
+[3] LLM Prompt Injection Prevention Cheat Sheet › Primary Defenses > Input Validation and Sanitization: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html#input-validation-and-sanitization
+[5] LLM Prompt Injection Prevention Cheat Sheet › Best Practices Checklist: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html#best-practices-checklist
+Warnings: 
+--------------------------------------------------
+What is the capital of Iceland?
+У базі знань немає достатньої інформації для відповіді.
+
+Warnings: 
+--------------------------------------------------

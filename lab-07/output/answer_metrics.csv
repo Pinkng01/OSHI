@@ -1,0 +1,6 @@
+﻿question,expected_doc,best_similarity,threshold,refused,citations,expected_in_top_k,seconds,warnings
+Як безпечно зберігати паролі?,password-storage,0.7208597660064697,0.4735127091407776,False,5,True,23.8,
+@sql-injection How do parameterized queries protect an application?,sql-injection,0.6720996499061584,0.4735127091407776,False,2,True,9.4,
+Як обмежити типи файлів під час завантаження?,file-upload,0.631754994392395,0.4735127091407776,False,2,True,11.95,
+Як захистити LLM від prompt injection?,llm-prompt-injection,0.7129781246185303,0.4735127091407776,False,3,True,11.26,
+What is the capital of Iceland?,,0.3121204972267151,0.4735127091407776,True,0,,3.48,
